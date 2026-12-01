@@ -1,7 +1,4 @@
 # Blender Models
-
-S0R4 STUDIO の Blender モデル置き場です。
-
 ## スーツ (`suit.blend`)
 
 Blender 3.6 で作成。リグ付き。
