@@ -2,8 +2,10 @@
 
 S0R4 STUDIO の Blender モデル置き場です。
 
-| ファイル | 内容 |
-|---|---|
-| `suit.blend` | スーツのモデル (Blender 3.6 で作成) |
+## スーツ (`suit.blend`)
 
-ゲーム: [COMBO BLAST](https://github.com/GGOmode/COMBO-BLAST) / [itch.io](https://s0r4141.itch.io/)
+Blender 3.6 で作成。リグ付き。
+
+| 正面 | 斜め | 背面 |
+|---|---|---|
+| ![正面](images/suit_front.png) | ![斜め](images/suit_angle.png) | ![背面](images/suit_back.png) |
